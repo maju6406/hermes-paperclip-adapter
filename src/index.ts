@@ -21,7 +21,13 @@ export const label = ADAPTER_LABEL;
  * prefer detectModel() plus manual entry over curated placeholder models,
  * since Hermes availability depends on the user's local configuration.
  */
-export const models: { id: string; label: string }[] = [];
+export const models: { id: string; label: string }[] = [
+  { id: "anthropic/claude-sonnet-4.6", label: "Anthropic Claude Sonnet 4.6" },
+  { id: "anthropic/claude-sonnet-4.7", label: "Anthropic Claude Sonnet 4.7" },
+  { id: "anthropic/claude-opus-4.7", label: "Anthropic Claude Opus 4.7" },
+  { id: "openrouter/gpt-4o-mini", label: "OpenRouter GPT-4o-mini" },
+  { id: "openai-codex/gpt-4o", label: "OpenAI GPT-4o" },
+];
 
 /**
  * Documentation shown in the Paperclip UI when configuring a Hermes agent.
